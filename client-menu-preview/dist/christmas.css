@@ -17,3 +17,4 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opa
 .dish strong{color:#f5c033}
 @media(max-width:600px){.menu-brand::after{left:calc(16px + 92px);top:-3px;width:43px;height:35px}}
 @media(prefers-reduced-motion:reduce){body::before{animation:none}}
+.menu-footer{position:relative;z-index:1;padding:20px 16px;text-align:center;border-top:1px solid #343337;background:#09090b;color:#c8c7c6;font-size:13px;line-height:1.5}
