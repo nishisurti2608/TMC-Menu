@@ -9059,7 +9059,7 @@ var e = (e, t) => () => (t || (e((t = { exports: {} }).exports, t, t.exports), e
 	"tava-pulao": "/images/menu/tava-pulao.webp",
 	"thums-up": "/images/menu/thumsup.webp",
 	"vada-pav-one": "/images/menu/vadapau.webp",
-	"cheese-vada-pav": "/images/menu/vadapau.webp",
+	"cheese-vada-pav": "/images/menu/cheese-vada-pav.jpg",
 	"vada-pav-two": "/images/menu/vadapau-2-pieces.webp",
 	"veg-noodles": "/images/menu/veg-noodels.webp",
 	"veggie-burger": "/images/menu/viggie-burger.webp",
