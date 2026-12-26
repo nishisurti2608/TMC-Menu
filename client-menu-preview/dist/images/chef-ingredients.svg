@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bread" x2=".2" y2="1"><stop stop-color="#ffe09b"/><stop offset=".6" stop-color="#dd923b"/><stop offset="1" stop-color="#a65324"/></linearGradient>
+    <linearGradient id="gold" x2=".3" y2="1"><stop stop-color="#fff1ad"/><stop offset="1" stop-color="#e5a539"/></linearGradient>
+    <linearGradient id="bean" x2="1" y2="1"><stop stop-color="#c95848"/><stop offset="1" stop-color="#722a35"/></linearGradient>
+    <linearGradient id="chick" x2=".7" y2="1"><stop stop-color="#ffe2a0"/><stop offset="1" stop-color="#c48a3d"/></linearGradient>
+    <g id="bowl"><ellipse cx="32" cy="48" rx="22" ry="5" fill="#0c1020" opacity=".35"/><path d="M7 29h50c-2 14-11 21-25 21S9 43 7 29" fill="#508a8d" stroke="#295c65" stroke-width="2"/><ellipse cx="32" cy="29" rx="25" ry="9" fill="#9fc7bd" stroke="#396e72" stroke-width="2"/></g>
+    <g id="kidney"><path d="M-7-8c6-5 15-2 16 5 2 8-5 14-12 13-5-1-7-4-6-8 1-3 5-3 5-6 0-2-2-2-3-4z" fill="url(#bean)" stroke="#692b35" stroke-width="1.3"/><path d="M-2-3c4 1 5 4 3 7" stroke="#efa08a" stroke-width="1.5" stroke-linecap="round" fill="none"/></g>
+    <g id="gram"><path d="M-8 1c-1-6 3-11 9-11 5 0 8 3 9 7l3 3-4 3c-2 5-7 7-12 5-3-1-5-3-5-7z" fill="url(#chick)" stroke="#ad7634" stroke-width="1.3"/><path d="M0-7c3 2 4 5 3 8" stroke="#bf8846" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+  </defs>
+  <symbol id="pav" viewBox="0 0 64 64">
+    <path d="M7 32c0-12 8-21 20-21 5 0 9 2 12 5 9-2 18 5 18 17v12c-2 6-12 9-24 8-13 2-25-1-26-8z" fill="url(#bread)" stroke="#9c572b" stroke-width="2"/>
+    <path d="M8 32c11 4 19 4 25 1 8 4 16 3 24 0M32 17c-4 5-5 10-4 16" stroke="#b06d34" stroke-width="2" fill="none"/>
+    <path d="M14 22c3-5 7-7 13-8" stroke="#ffebbb" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </symbol>
+  <symbol id="bhaji" viewBox="0 0 64 64">
+    <use href="#bowl"/><ellipse cx="32" cy="28" rx="21" ry="7" fill="#c65d2a"/><path d="M13 29l8-4 7 3 6-4 7 3 8-2 5 5-13 4-16 1z" fill="#e78236"/>
+    <path d="M19 26l4 2m9-4 3 3m7 2 4-2m-20 6 4-2" stroke="#6a9c49" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M26 25l5 2m-8 4 3 1m12-4 3 1" stroke="#ffc66d" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="butter" viewBox="0 0 64 64">
+    <path d="M8 43l25-13 24 10-25 14z" fill="#627e8c" stroke="#334e61" stroke-width="2"/>
+    <path d="M17 25l24-11 14 8-24 12z" fill="#fff0a7"/><path d="M17 25l14 9v14l-14-9z" fill="#e9ad45"/><path d="M31 34l24-12v14L31 48z" fill="url(#gold)"/>
+  </symbol>
+  <symbol id="bun" viewBox="0 0 64 64">
+    <path d="M7 36c0-12 11-22 25-22s25 10 25 22l-3 10c-9 9-35 9-44 0z" fill="url(#bread)" stroke="#a15a2b" stroke-width="2"/>
+    <path d="M8 37c13 5 35 5 48 0" stroke="#9e5026" stroke-width="2" fill="none"/><path d="M17 26c5-6 11-8 18-8" stroke="#ffe6aa" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </symbol>
+  <symbol id="potato" viewBox="0 0 64 64">
+    <path d="M9 37c1-11 12-22 27-23 14-1 22 8 20 20-2 14-14 21-28 20-13-1-20-7-19-17z" fill="#d8a15b" stroke="#996235" stroke-width="2"/>
+    <path d="M16 33c3-8 9-13 17-15" stroke="#f3c88a" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <g fill="#9c6a3a"><ellipse cx="22" cy="39" rx="2" ry="1.4"/><ellipse cx="39" cy="25" rx="2" ry="1.5"/><ellipse cx="46" cy="40" rx="2.2" ry="1.4"/><ellipse cx="31" cy="47" rx="1.7" ry="1.3"/></g>
+  </symbol>
+  <symbol id="sev" viewBox="0 0 64 64">
+    <use href="#bowl"/><ellipse cx="32" cy="28" rx="21" ry="8" fill="#d99028"/>
+    <g stroke="#ffd66c" stroke-width="2.1" stroke-linecap="round"><path d="M13 28l13-5m-8 9 15-9m-9 11 15-10m-7 11 14-10m-6 10 11-7m-33-4 11 7m-5-10 14 9m-5-10 12 8m-5-8 10 5"/></g>
+  </symbol>
+  <symbol id="vada" viewBox="0 0 64 64">
+    <path d="M8 34c-1-11 10-21 24-22 15-1 24 8 25 20 1 13-10 22-25 23C18 56 9 48 8 34z" fill="url(#bread)" stroke="#9e5425" stroke-width="2"/>
+    <g fill="#b46a2d"><circle cx="19" cy="30" r="2"/><circle cx="36" cy="20" r="2"/><circle cx="45" cy="37" r="2.5"/><circle cx="25" cy="44" r="2"/></g>
+    <g fill="#698443"><circle cx="26" cy="26" r="1.7"/><circle cx="39" cy="42" r="1.7"/><circle cx="47" cy="26" r="1.4"/></g>
+  </symbol>
+  <symbol id="cheese" viewBox="0 0 64 64">
+    <path d="M8 35L38 13l18 13-29 13z" fill="#ffe083" stroke="#c58d37" stroke-width="1.5"/>
+    <path d="M8 35l19 4v16L8 48z" fill="#e6a741"/><path d="M27 39l29-13v17L27 55z" fill="#f4c055" stroke="#c58d37" stroke-width="1.5"/>
+    <g fill="#d99b38"><ellipse cx="38" cy="40" rx="3" ry="4"/><ellipse cx="48" cy="35" rx="2.5" ry="3"/><ellipse cx="17" cy="43" rx="2" ry="3"/></g>
+  </symbol>
+  <symbol id="rajma" viewBox="0 0 64 64">
+    <use href="#kidney" transform="translate(19 24) rotate(-35)"/><use href="#kidney" transform="translate(40 21) rotate(45)"/>
+    <use href="#kidney" transform="translate(28 41) rotate(20)"/><use href="#kidney" transform="translate(49 40) rotate(-30)"/>
+  </symbol>
+  <symbol id="chole" viewBox="0 0 64 64">
+    <use href="#gram" transform="translate(19 20) rotate(-25)"/><use href="#gram" transform="translate(40 21) rotate(25)"/>
+    <use href="#gram" transform="translate(14 40) rotate(25)"/><use href="#gram" transform="translate(34 42) rotate(-20)"/><use href="#gram" transform="translate(51 38) rotate(55) scale(.8)"/>
+  </symbol>
+  <symbol id="rice" viewBox="0 0 64 64">
+    <use href="#bowl"/><path d="M10 28c3-7 11-13 22-13s20 6 22 13c-11 10-34 10-44 0" fill="#fff2cf"/>
+    <g stroke="#d4b881" stroke-width="1.4" stroke-linecap="round"><path d="M16 26l4-3m4 5 4-4m5-4 4 2m4 3 4-2m-12 8 4-3m-16 3 3-2m20 1 4-3"/></g>
+  </symbol>
+  <symbol id="spices" viewBox="0 0 64 64">
+    <use href="#bowl"/><ellipse cx="32" cy="28" rx="21" ry="7" fill="#b35c32"/><path d="M14 29l10-8 9 7 8-8 10 9-19 6z" fill="#db8539"/>
+    <path d="M23 26l6-3m8 5 7-4m-17 8 5-2" stroke="#f7bd67" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="paneer" viewBox="0 0 64 64">
+    <g stroke="#c7a977" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M8 26l13-8 13 7-13 9z" fill="#fff4d6"/><path d="M8 26l13 8v13L8 39z" fill="#e4c997"/><path d="M21 34l13-9v14l-13 8z" fill="#f2dcb2"/>
+      <path d="M31 17l12-7 13 7-13 8z" fill="#fff4d6"/><path d="M31 17l12 8v13l-12-8z" fill="#e4c997"/><path d="M43 25l13-8v13l-13 8z" fill="#f2dcb2"/>
+      <path d="M31 39l12-8 13 8-13 8z" fill="#fff4d6"/><path d="M31 39l12 8v12l-12-8z" fill="#e4c997"/><path d="M43 47l13-8v12l-13 8z" fill="#f2dcb2"/>
+    </g>
+  </symbol>
+  <symbol id="naan" viewBox="0 0 64 64">
+    <path d="M9 45c-5-9 2-22 15-30 12-8 27-6 32 3 6 11-3 26-18 34-13 7-24 3-29-7z" fill="url(#bread)" stroke="#a45b2c" stroke-width="2"/>
+    <g fill="#a85d31"><ellipse cx="23" cy="27" rx="4" ry="2.5"/><ellipse cx="39" cy="19" rx="4" ry="2.5"/><ellipse cx="45" cy="34" rx="5" ry="3"/><ellipse cx="20" cy="43" rx="4" ry="2.5"/></g>
+    <g fill="#628347"><circle cx="29" cy="34" r="1.8"/><circle cx="36" cy="43" r="1.6"/><circle cx="48" cy="24" r="1.6"/></g>
+  </symbol>
+  <symbol id="gravy" viewBox="0 0 64 64">
+    <use href="#bowl"/><ellipse cx="32" cy="28" rx="21" ry="7" fill="#d96b37"/><path d="M19 28c8-5 20-4 26 0-8 4-17 4-23 1" stroke="#ffb875" stroke-width="2" fill="none"/>
+    <path d="M27 26l4 2m5 2 4-2" stroke="#68914c" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="kulcha" viewBox="0 0 64 64">
+    <ellipse cx="32" cy="34" rx="26" ry="19" transform="rotate(-12 32 34)" fill="url(#bread)" stroke="#a45b2c" stroke-width="2"/>
+    <g fill="#a45e30"><ellipse cx="18" cy="30" rx="4" ry="2"/><ellipse cx="33" cy="23" rx="4" ry="2"/><ellipse cx="44" cy="32" rx="4" ry="2"/><ellipse cx="26" cy="41" rx="4" ry="2"/><ellipse cx="40" cy="44" rx="3" ry="2"/></g>
+    <g fill="#64854b"><circle cx="25" cy="29" r="1.5"/><circle cx="37" cy="34" r="1.5"/></g>
+  </symbol>
+  <symbol id="noodles" viewBox="0 0 64 64">
+    <use href="#bowl"/><ellipse cx="32" cy="28" rx="21" ry="8" fill="#d89b39"/>
+    <g stroke="#ffe08a" stroke-width="2" fill="none" stroke-linecap="round"><path d="M13 27q7-8 13 0t13 0 12 0M15 31q7-8 13 0t13 0 10 0M21 24q6-5 12 0t12 0"/></g>
+  </symbol>
+  <symbol id="lemon" viewBox="0 0 64 64">
+    <path d="M8 34c3-13 15-23 29-23l7 2 5-2 1 6c8 12 2 25-9 33-10 7-23 6-30-2l-5-3 3-4z" fill="#f3cf42" stroke="#bd9b28" stroke-width="2"/>
+    <path d="M16 30c4-7 11-12 20-14" stroke="#fff3a0" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </symbol>
+  <symbol id="fries" viewBox="0 0 64 64">
+    <g fill="url(#gold)" stroke="#bb8131" stroke-width="1.3"><path d="M13 19l5-2 7 25-6 2z"/><path d="M22 12l6-1 4 29-6 1z"/><path d="M32 15l6-2-1 29-6-1z"/><path d="M43 12l6 2-8 29-6-2z"/><path d="M50 22l5 3-11 20-5-3z"/></g>
+    <path d="M11 34q21 12 42 0l-5 20H17z" fill="#b84e40" stroke="#803830" stroke-width="2"/>
+  </symbol>
+  <symbol id="tea" viewBox="0 0 64 64">
+    <path d="M45 25c15-4 17 14 4 17" stroke="#6a9e9c" stroke-width="5" fill="none"/><path d="M9 23h39l-3 18c-2 8-8 12-17 12s-16-4-18-12z" fill="#75aaa5" stroke="#467d7d" stroke-width="2"/>
+    <ellipse cx="28" cy="23" rx="20" ry="6" fill="#ad7150" stroke="#467d7d" stroke-width="2"/><path d="M20 15q-5-5 0-10m12 10q-5-5 0-10" stroke="#d3bda0" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="corn" viewBox="0 0 64 64">
+    <path d="M23 9c11-6 22 2 22 16 0 12-6 25-15 30-9-8-15-21-14-31 0-8 2-12 7-15z" fill="url(#gold)" stroke="#bf8b30" stroke-width="2"/>
+    <path d="M23 13l14 32m-19-22 17 26m-6-39 14 24M18 22l24-7m-24 16 26-8m-22 17 19-9" stroke="#d49b35" stroke-width="1.5"/>
+    <path d="M12 28c0 16 7 24 19 30-4-16-10-24-19-30zm42-1c0 14-8 25-23 31 5-16 13-26 23-31z" fill="#6e974c" stroke="#52773c" stroke-width="1.5"/>
+  </symbol>
+</svg>

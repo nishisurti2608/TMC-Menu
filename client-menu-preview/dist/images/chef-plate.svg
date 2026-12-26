@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <radialGradient id="ceramic"><stop stop-color="#fff9e8"/><stop offset=".68" stop-color="#f3e5c4"/><stop offset=".76" stop-color="#c4a05d"/><stop offset=".87" stop-color="#f6e7c5"/><stop offset="1" stop-color="#b58c42"/></radialGradient>
+    <radialGradient id="well"><stop stop-color="#fff9e9"/><stop offset="1" stop-color="#e8d6ad"/></radialGradient>
+  </defs>
+  <circle cx="120" cy="122" r="116" fill="#090b14" opacity=".4"/>
+  <circle cx="120" cy="118" r="113" fill="url(#ceramic)" stroke="#c59d50" stroke-width="2"/>
+  <circle cx="120" cy="118" r="104" fill="none" stroke="#a47c36" stroke-width="1.5" stroke-dasharray="2 5"/>
+  <circle cx="120" cy="118" r="91" fill="url(#well)" stroke="#c7a45f" stroke-width="2"/>
+  <circle cx="120" cy="118" r="86" fill="none" stroke="#fff7e4" stroke-width="1.5"/>
+  <path d="M29 80a100 100 0 0 1 80-61" fill="none" stroke="#fffaf0" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+</svg>

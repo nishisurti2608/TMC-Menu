@@ -1,0 +1,57 @@
+.chef-launch{position:fixed;right:18px;bottom:max(18px,env(safe-area-inset-bottom));z-index:5;display:flex;align-items:center;gap:9px;padding:11px 17px;border:1px solid #ffdb8d;border-radius:30px;background:linear-gradient(135deg,#ffdc86,#e8a836);color:#271706;font-weight:700;font-size:14px;box-shadow:0 5px 22px #0009,0 0 16px #f5b74336}
+.chef-launch svg{width:24px;height:24px;flex:none}
+.chef-launch:hover{filter:brightness(1.08)}
+.menu-footer{padding-bottom:76px}
+.chef-dialog{width:min(540px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid #72583b;border-radius:22px;background:#111113;color:#f9f2e7;box-shadow:0 22px 80px #000a;overflow:auto}
+.chef-dialog::backdrop{background:#080808bf;backdrop-filter:blur(3px)}
+.chef-dialog-header{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border-bottom:1px solid #393939;background:#09090b}
+.chef-wordmark{display:flex;align-items:center;gap:10px}
+.chef-wordmark span{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#f5c033;border:1px solid #665229;border-radius:20px;padding:5px 9px}
+.chef-close{width:36px;height:36px;border:1px solid #484848;border-radius:50%;background:#242424;color:#fff;font-size:24px;line-height:1}
+.chef-stage{padding:20px}
+.chef-stage h2,.chef-stage h3,.chef-stage p{margin:0}
+.chef-stage h2,.chef-stage h3{font-family:Arial,Helvetica,sans-serif;color:#f5c033;font-weight:700;letter-spacing:-1px}
+.chef-stage h2{font-size:clamp(29px,7vw,42px);line-height:1.1}
+.chef-stage h3{font-size:26px;line-height:1.15}
+.chef-stage p{line-height:1.5;color:#d0d0d0}
+.chef-intro,.chef-result{text-align:center}
+.chef-pot-art{display:block;width:min(220px,70%);margin:0 auto 6px}
+.chef-kicker{font-size:10px!important;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#f5c033!important;margin-bottom:6px!important}
+.chef-intro>p:not(.chef-kicker),.chef-result>p{margin:10px 0}
+.chef-primary,.chef-secondary{border:0;border-radius:12px;padding:12px 18px;font-size:15px;font-weight:700;min-height:44px}
+.chef-primary{background:linear-gradient(135deg,#ffdf93,#e5a039);color:#261708}
+.chef-secondary{background:#242424;color:#f7e5b7;border:1px solid #55504a}
+.chef-primary:disabled{opacity:.45;cursor:default}
+.chef-intro .chef-primary,.chef-result .chef-primary{margin-top:12px}
+.chef-progress{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:#f5c033;margin-bottom:10px}
+.chef-progress-track{height:5px;border-radius:5px;background:#353535;overflow:hidden;margin-bottom:18px}
+.chef-progress-track span{display:block;height:100%;background:#f5c033;border-radius:5px}
+.chef-ticket{padding:14px;border:1px dashed #715b31;border-radius:13px;background:linear-gradient(125deg,#25221a,#1b1b1b);margin-bottom:16px}
+.chef-ticket p{font-size:13px;margin-top:4px}
+.chef-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 14px}
+.chef-ingredient{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:76px;padding:8px 4px;border:1px solid #444444;border-radius:12px;background:#202020;color:#f5f3ef;font-size:12px;font-weight:600;text-align:center}
+.chef-food-icon{display:block;width:42px;height:42px;flex:none;overflow:visible}
+.chef-ingredient span{font-size:12px;line-height:1.2}
+.chef-ingredient[aria-pressed=true]{border-color:#f5c033;background:#382d13;box-shadow:inset 0 0 0 1px #f5c033}
+.chef-ingredient:disabled{opacity:.45;cursor:default}
+.chef-plating{text-align:center;margin:4px 0 18px}
+.chef-plate{position:relative;width:190px;aspect-ratio:1;margin:4px auto;background:url('/images/chef-plate.svg') center/contain no-repeat;filter:drop-shadow(0 5px 9px #08071080)}
+.chef-plate-slot{position:absolute;display:grid;place-items:center;width:27%;aspect-ratio:1;transform:translate(-50%,-50%);padding:0;border:1px dashed #b39b68;border-radius:50%;background:#f3e6c8aa;color:#897447;font-size:22px;line-height:1}
+.chef-plate-slot.slot-0{left:50%;top:30%}
+.chef-plate-slot.slot-1{left:35%;top:62%}
+.chef-plate-slot.slot-2{left:65%;top:62%}
+.chef-plate-slot.filled{border:1px solid #b49a62;background:#fff1d2;box-shadow:0 2px 4px #997b4455}
+.chef-plate-slot .chef-food-icon{width:90%;height:90%}
+.chef-plate-hint{font-size:11px;color:#b6b6b6!important}
+.chef-actions{display:flex;gap:8px;flex-wrap:wrap}
+.chef-feedback{padding:12px;border-radius:10px;background:#292416;margin:12px 0;color:#f5c033}
+.chef-reveal{display:block;width:100%;max-height:210px;object-fit:contain;border-radius:12px;margin:10px 0;background:#151515}
+.chef-stage button:focus-visible,.chef-close:focus-visible,.chef-launch:focus-visible{outline:3px solid #ffdc87;outline-offset:3px}
+@media(max-width:420px){.chef-launch{right:10px;bottom:max(10px,env(safe-area-inset-bottom));padding:9px 12px;font-size:12px}.chef-stage{padding:14px}.chef-options{gap:6px}.chef-ingredient{font-size:11px;min-height:66px}}
+.chef-wordmark img{width:72px;height:43px;object-fit:contain;mix-blend-mode:screen}
+.chef-dialog-header{position:relative}
+.chef-dialog-header::after{content:"";position:absolute;bottom:-1px;left:0;width:100%;height:2px;background:linear-gradient(90deg,#f5c033 0 33.33%,#ed3038 33.33% 66.66%,#a5bb65 66.66% 100%)}
+.chef-intro,.chef-result{background:radial-gradient(ellipse at 50% 12%,#3c301a 0%,transparent 58%);border-radius:16px;padding:8px}
+.chef-ticket{border-left:3px solid #f5c033}
+.chef-launch,.chef-primary{background:linear-gradient(135deg,#ffdc7c,#f5c033 55%,#d79a20)}
+.chef-dialog{border-color:#51452e}

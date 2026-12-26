@@ -12,7 +12,9 @@
     <link rel="icon" href="/images/tmc-logo.webp" />
     <link rel="stylesheet" href="/styles.css" />
     <link rel="stylesheet" href="/winter.css" />
+    <link rel="stylesheet" href="/master-chef.css?v=2" />
     <script src="/analytics.js" defer></script>
+    <script src="/master-chef.js" defer></script>
     <script src="/menu.js?v=2" type="module"></script>
   </head>
   <body>
@@ -816,6 +818,20 @@
         </main>
       </div>
     </div>
+    <button class="chef-launch" id="chef-launch" type="button" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 14a5 5 0 1 1 1-9 5 5 0 0 1 8 0 5 5 0 1 1 1 9v6H7z"/><path d="M7 17h10"/></svg>
+      <span>Play TMC Master Chef</span>
+    </button>
+    <dialog class="chef-dialog" id="chef-dialog" aria-labelledby="chef-title">
+      <div class="chef-dialog-header">
+        <div class="chef-wordmark">
+          <img src="/images/tmc-logo.webp" alt="TMC — The Masala Coder" />
+          <span>Master Chef</span>
+        </div>
+        <button class="chef-close" type="button" aria-label="Close game">×</button>
+      </div>
+      <div id="chef-stage" class="chef-stage"></div>
+    </dialog>
     <footer class="menu-footer">&copy; 2026 TMC · The Masala Coder. All rights reserved.</footer>
     <script id="menu-data" type="application/json">
       [
