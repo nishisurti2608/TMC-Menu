@@ -1,0 +1,20 @@
+body{background:#08090c;color:#f5f3ef;min-height:100vh}
+#preview-root{position:relative;z-index:1}
+.menu-brand{background:#09090b;border-bottom:1px solid #343337}
+.menu-navigation{background:#111218;border-color:#34343b}
+.category-tabs button{background:#222329;border-color:#45464d;color:#f5f3ef}
+.category-tabs button[aria-pressed=true]{background:#f5c033;border-color:#f5c033;color:#111}
+.menu-heading span,.menu-empty{color:#c8c7c6}
+.menu-search input{background:#1c1d23;border-color:#45464d;color:#fff}
+.menu-search input::placeholder{color:#b5b5bb}
+.search-clear{color:#fff}
+.dish{background:#1b1c21;border-color:#37383e}
+.dish-photo{background:#141519}
+.dish strong{color:#f5c033}
+.menu-footer{position:relative;z-index:1;padding:20px 16px;text-align:center;border-top:1px solid #343337;background:#09090b;color:#c8c7c6;font-size:13px;line-height:1.5}
+body::before,body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none}
+body::before{opacity:.65;background-image:radial-gradient(2px 2px at 18px 24px,#fff 85%,transparent),radial-gradient(1.5px 1.5px at 75px 92px,#dce9ff 85%,transparent),radial-gradient(2.5px 2.5px at 132px 58px,#fff 85%,transparent);background-size:157px 173px,211px 239px,307px 281px;animation:menu-snowfall 18s linear infinite}
+body::after{opacity:.45;background:url('/images/snowflakes.svg') 0 0/260px 290px repeat;animation:menu-flakefall 24s linear infinite}
+@keyframes menu-snowfall{to{background-position:70px 692px,-60px 717px,90px 843px}}
+@keyframes menu-flakefall{to{background-position:260px 580px}}
+@media(prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
