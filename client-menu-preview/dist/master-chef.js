@@ -60,6 +60,7 @@
     rounds = shuffle(recipes).slice(0, roundCount);
     round = 0;
     score = 0;
+    window.trackMenuEvent?.("master_chef_start");
     renderRound();
   }
 
@@ -137,6 +138,7 @@
     served = true;
     const earned = Math.max(20, 100 - attempts * 20);
     score += earned;
+    if (round + 1 === roundCount) window.trackMenuEvent?.("master_chef_complete");
     feedback.textContent = "Perfect plate! +" + earned + " points";
     const photoElement = document.createElement("img");
     photoElement.className = "chef-reveal";

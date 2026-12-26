@@ -9159,7 +9159,7 @@ function v({ items: e }) {
 				children: [
 					/* @__PURE__ */ (0, _.jsxs)("div", {
 						className: "menu-heading",
-						children: [/* @__PURE__ */ (0, _.jsx)("h1", { children: "Our Menu" }), /* @__PURE__ */ (0, _.jsx)("span", { children: "CAD · Prices Before Tax" })]
+						children: [/* @__PURE__ */ (0, _.jsx)("h1", { children: "TMC Indian Menu" }), /* @__PURE__ */ (0, _.jsx)("span", { children: "CAD · Prices Before Tax" })]
 					}),
 					/* @__PURE__ */ (0, _.jsxs)("div", {
 						className: "menu-search",

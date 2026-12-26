@@ -1,0 +1,16 @@
+.menu-guide,.seo-page{position:relative;z-index:1;max-width:1200px;margin:auto;padding:24px 20px 36px;color:#f5f3ef}
+.menu-guide{border-top:1px solid #343337}
+.menu-guide h2,.seo-page h1,.seo-page h2{margin:0 0 10px}
+.menu-guide p,.seo-page p{line-height:1.55;color:#c8c7c6}
+.menu-guide a,.seo-page a,.seo-back{color:#f5c033;font-weight:700}
+.seo-header{position:relative;z-index:1}
+.seo-back{display:inline-block;text-decoration:none;border:1px solid #665229;border-radius:24px;padding:10px 16px;color:#f5c033}
+.seo-page{padding-top:32px}
+.seo-page h1{font-size:clamp(34px,6vw,58px)}
+.seo-eyebrow{color:#f5c033!important;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.seo-dishes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0}
+.seo-dishes article{background:#1b1c21;border:1px solid #37383e;border-radius:14px;overflow:hidden;padding:12px}
+.seo-dishes img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;border-radius:9px;background:#141519;margin-bottom:12px}
+.seo-dishes h2{font-size:19px}
+.seo-price{color:#f5c033!important;font-weight:700;margin:0}
+@media(max-width:600px){.menu-guide,.seo-page{padding-left:16px;padding-right:16px}.seo-dishes{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.seo-dishes article{padding:8px}.seo-dishes h2{font-size:15px}}
