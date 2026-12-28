@@ -9119,6 +9119,8 @@ var g = /* @__PURE__ */ e(((e) => {
 	t.exports = g();
 })))();
 function v({ items: e }) {
+	const tr = text => text;
+	const dishName = item => item.name;
 	let t = [...new Set(e.map((e) => e.category))], [n, r] = (0, l.useState)("All"), [i, a] = (0, l.useState)(""), o = (0, l.useRef)(null), s = i.trim().toLowerCase(), c = t.map((t) => ({
 		name: t,
 		items: e.filter((e) => p(e, t) && (n === "All" || n === t) && e.name.toLowerCase().includes(s))
@@ -9129,7 +9131,7 @@ function v({ items: e }) {
 			/* @__PURE__ */ (0, _.jsx)("a", {
 				className: "skip-link",
 				href: "#menu",
-				children: "Skip to menu"
+				children: tr("Skip to menu")
 			}),
 			/* @__PURE__ */ (0, _.jsxs)("header", {
 				className: "menu-brand",
@@ -9138,18 +9140,18 @@ function v({ items: e }) {
 					alt: "TMC — The Masala Coder",
 					width: "180",
 					height: "76"
-				}), /* @__PURE__ */ (0, _.jsx)("span", { children: "Menu" })]
+				}), /* @__PURE__ */ (0, _.jsx)("a", { className: "call-us-button", href: "tel:+16478768813", "aria-label": "Call TMC at (647) 876-8813", children: "Call Us" })]
 			}),
 			/* @__PURE__ */ (0, _.jsx)("nav", {
 				className: "menu-navigation",
-				"aria-label": "Menu categories",
+				"aria-label": tr("Menu categories"),
 				children: /* @__PURE__ */ (0, _.jsx)("div", {
 					className: "category-tabs",
 					children: ["All", ...t].map((e) => /* @__PURE__ */ (0, _.jsx)("button", {
 						type: "button",
 						"aria-pressed": n === e,
 						onClick: () => r(e),
-						children: e
+						children: tr(e)
 					}, e))
 				})
 			}),
@@ -9159,7 +9161,7 @@ function v({ items: e }) {
 				children: [
 					/* @__PURE__ */ (0, _.jsxs)("div", {
 						className: "menu-heading",
-						children: [/* @__PURE__ */ (0, _.jsx)("h1", { children: "TMC Indian Menu" }), /* @__PURE__ */ (0, _.jsx)("span", { children: "CAD · Prices Before Tax" })]
+						children: [/* @__PURE__ */ (0, _.jsx)("h1", { children: tr("TMC Indian Menu") }), /* @__PURE__ */ (0, _.jsx)("span", { children: tr("CAD · Prices Before Tax") })]
 					}),
 					/* @__PURE__ */ (0, _.jsxs)("div", {
 						className: "menu-search",
@@ -9167,20 +9169,20 @@ function v({ items: e }) {
 							/* @__PURE__ */ (0, _.jsx)("label", {
 								className: "sr-only",
 								htmlFor: "menu-search",
-								children: "Search menu"
+								children: tr("Search menu")
 							}),
 							/* @__PURE__ */ (0, _.jsx)("input", {
 								ref: o,
 								id: "menu-search",
 								type: "search",
-								placeholder: "Search dishes",
+								placeholder: tr("Search dishes"),
 								value: i,
 								onChange: (e) => a(e.target.value)
 							}),
 							i.length > 0 && /* @__PURE__ */ (0, _.jsx)("button", {
 								className: "search-clear",
 								type: "button",
-								"aria-label": "Clear search",
+								"aria-label": tr("Clear search"),
 								onClick: () => {
 									a(""), o.current?.focus();
 								},
@@ -9194,14 +9196,14 @@ function v({ items: e }) {
 					/* @__PURE__ */ (0, _.jsxs)("p", {
 						className: "sr-only",
 						role: "status",
-						children: [new Set(c.flatMap((e) => e.items.map((e) => e.id))).size, " menu items"]
+						children: [new Set(c.flatMap((e) => e.items.map((e) => e.id))).size, " " + tr("menu items")]
 					}),
 					c.map((e) => /* @__PURE__ */ (0, _.jsxs)("section", {
 						className: "menu-category",
 						"aria-labelledby": `category-${t.indexOf(e.name)}`,
 						children: [/* @__PURE__ */ (0, _.jsx)("h2", {
 							id: `category-${t.indexOf(e.name)}`,
-							children: e.name
+							children: tr(e.name)
 						}), /* @__PURE__ */ (0, _.jsx)("div", {
 							className: "dish-grid",
 							children: e.items.map((e) => /* @__PURE__ */ (0, _.jsxs)("article", {
@@ -9210,7 +9212,7 @@ function v({ items: e }) {
 									className: "dish-photo",
 									children: /* @__PURE__ */ (0, _.jsx)("img", {
 										src: f(e),
-										alt: e.name,
+										alt: dishName(e),
 										width: "640",
 										height: "640",
 										loading: "lazy"
@@ -9218,7 +9220,7 @@ function v({ items: e }) {
 								}), /* @__PURE__ */ (0, _.jsxs)("div", {
 									className: "dish-details",
 									children: [
-										/* @__PURE__ */ (0, _.jsx)("h3", { children: e.name }),
+										/* @__PURE__ */ (0, _.jsx)("h3", { children: dishName(e) }),
 										/* @__PURE__ */ (0, _.jsxs)("strong", { children: ["$", e.price.toFixed(2)] }),
 									]
 								})]
@@ -9228,7 +9230,7 @@ function v({ items: e }) {
 					!c.length && /* @__PURE__ */ (0, _.jsx)("p", {
 						role: "status",
 						className: "menu-empty",
-						children: "No dishes match your search."
+						children: tr("No dishes match your search.")
 					})
 				]
 			})

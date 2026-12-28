@@ -2,7 +2,9 @@
   const dialog = document.getElementById("chef-dialog");
   const launch = document.getElementById("chef-launch");
   const stage = document.getElementById("chef-stage");
+  const tr = (key, values = {}) => key.replace(/\{(\w+)\}/g, (match, name) => String(values[name] ?? match));
   const menu = new Map(JSON.parse(document.getElementById("menu-data").textContent).map(item => [item.id, item]));
+  const dishName = item => item.name;
   const ingredients = {
     pav: "Pav", bhaji: "Vegetable bhaji", butter: "Butter",
     bun: "Dabeli bun", potato: "Potato", sev: "Sev",
@@ -48,11 +50,11 @@
     stage.innerHTML = `
       <div class="chef-intro">
         <img class="chef-pot-art" src="/images/chef-pot.svg" alt="">
-        <p class="chef-kicker">The waiting game</p>
-        <h2 id="chef-title">TMC Master Chef</h2>
-        <p>Welcome to the TMC kitchen! Read each menu order, pick its three ingredients, and serve it for points.</p>
-        <p>Five orders. No rush. Can you earn the Master Chef title?</p>
-        <button class="chef-primary" type="button" data-action="start">Start Cooking</button>
+        <p class="chef-kicker">${tr("The waiting game")}</p>
+        <h2 id="chef-title">${tr("TMC Master Chef")}</h2>
+        <p>${tr("Welcome to the TMC kitchen! Read each menu order, pick its three ingredients, and serve it for points.")}</p>
+        <p>${tr("Five orders. No rush. Can you earn the Master Chef title?")}</p>
+        <button class="chef-primary" type="button" data-action="start">${tr("Start Cooking")}</button>
       </div>`;
   }
 
@@ -72,24 +74,24 @@
     const extras = shuffle(Object.keys(ingredients).filter(key => !needed.includes(key))).slice(0, 3);
     options = shuffle([...needed, ...extras]);
     stage.innerHTML = `
-      <div class="chef-progress"><span>Order ${round + 1} of ${roundCount}</span><span>★ ${score} points</span></div>
+      <div class="chef-progress"><span>${tr("Order {n} of {total}", { n: round + 1, total: roundCount })}</span><span>★ ${tr("{n} points", { n: score })}</span></div>
       <div class="chef-progress-track" aria-hidden="true"><span style="width:${round / roundCount * 100}%"></span></div>
       <div class="chef-ticket">
-        <p class="chef-kicker">Kitchen order</p>
-        <h2 id="chef-title">${menu.get(id).name}</h2>
-        <p>Choose the three ingredients that belong in this dish.</p>
+        <p class="chef-kicker">${tr("Kitchen order")}</p>
+        <h2 id="chef-title">${dishName(menu.get(id))}</h2>
+        <p>${tr("Choose the three ingredients that belong in this dish.")}</p>
       </div>
       <div class="chef-plating">
-        <p class="chef-kicker" id="chef-plate-label">Your plate · 0 / 3</p>
+        <p class="chef-kicker" id="chef-plate-label">${tr("Your plate · {n} / 3", { n: 0 })}</p>
         <div class="chef-plate" role="group" aria-labelledby="chef-plate-label"></div>
-        <p class="chef-plate-hint">Tap an ingredient to remove it from the plate.</p>
+        <p class="chef-plate-hint">${tr("Tap an ingredient to remove it from the plate.")}</p>
       </div>
-      <p class="chef-kicker">Ingredient pantry</p>
-      <div class="chef-options" aria-label="Ingredient choices">
-        ${options.map(key => `<button class="chef-ingredient" type="button" data-ingredient="${key}" aria-pressed="false">${ingredientIcon(key)}<span>${ingredients[key]}</span></button>`).join("")}
+      <p class="chef-kicker">${tr("Ingredient pantry")}</p>
+      <div class="chef-options" aria-label="${tr("Ingredient choices")}">
+        ${options.map(key => `<button class="chef-ingredient" type="button" data-ingredient="${key}" aria-pressed="false">${ingredientIcon(key)}<span>${tr(ingredients[key])}</span></button>`).join("")}
       </div>
       <div class="chef-feedback" role="status" hidden></div>
-      <div class="chef-actions"><button class="chef-primary" type="button" data-action="serve" disabled>Serve Dish</button></div>`;
+      <div class="chef-actions"><button class="chef-primary" type="button" data-action="serve" disabled>${tr("Serve Dish")}</button></div>`;
     updatePlate();
     focusTitle();
   }
@@ -97,7 +99,7 @@
   function updatePlate() {
     const plate = stage.querySelector(".chef-plate");
     plate.replaceChildren();
-    stage.querySelector("#chef-plate-label").textContent = "Your plate · " + selected.size + " / 3";
+    stage.querySelector("#chef-plate-label").textContent = tr("Your plate · {n} / 3", { n: selected.size });
     for (let i = 0; i < 3; i++) {
       const key = [...selected][i];
       const slot = document.createElement(key ? "button" : "span");
@@ -105,8 +107,8 @@
       if (key) {
         slot.type = "button";
         slot.dataset.remove = key;
-        slot.setAttribute("aria-label", "Remove " + ingredients[key]);
-        slot.title = ingredients[key];
+        slot.setAttribute("aria-label", tr("Remove {name}", { name: tr(ingredients[key]) }));
+        slot.title = tr(ingredients[key]);
         slot.innerHTML = ingredientIcon(key);
         slot.disabled = served;
       } else {
@@ -132,22 +134,22 @@
     feedback.hidden = false;
     if (correct !== 3) {
       attempts++;
-      feedback.textContent = correct + " of 3 ingredients match. Tap a selected ingredient to swap it and try again.";
+      feedback.textContent = tr("{n} of 3 ingredients match. Tap a selected ingredient to swap it and try again.", { n: correct });
       return;
     }
     served = true;
     const earned = Math.max(20, 100 - attempts * 20);
     score += earned;
     if (round + 1 === roundCount) window.trackMenuEvent?.("master_chef_complete");
-    feedback.textContent = "Perfect plate! +" + earned + " points";
+    feedback.textContent = tr("Perfect plate! +{n} points", { n: earned });
     const photoElement = document.createElement("img");
     photoElement.className = "chef-reveal";
     photoElement.src = "/images/menu/" + photo;
-    photoElement.alt = menu.get(rounds[round][0]).name;
+    photoElement.alt = dishName(menu.get(rounds[round][0]));
     feedback.after(photoElement);
     const button = stage.querySelector('[data-action="serve"]');
     button.dataset.action = "next";
-    button.textContent = round + 1 === roundCount ? "See Results" : "Next Order";
+    button.textContent = tr(round + 1 === roundCount ? "See Results" : "Next Order");
     updatePlate();
     button.disabled = false;
     button.focus();
@@ -158,11 +160,11 @@
     stage.innerHTML = `
       <div class="chef-result">
         <img class="chef-pot-art" src="/images/chef-pot.svg" alt="">
-        <p class="chef-kicker">Kitchen complete</p>
-        <h2 id="chef-title">${rank}</h2>
-        <p>You served ${roundCount} dishes and earned <strong>${score} points</strong>.</p>
-        <button class="chef-primary" type="button" data-action="start">Play Again</button>
-        <button class="chef-secondary" type="button" data-action="close">Back to Menu</button>
+        <p class="chef-kicker">${tr("Kitchen complete")}</p>
+        <h2 id="chef-title">${tr(rank)}</h2>
+        <p>${tr("You served {n} dishes and earned {score} points.", { n: roundCount, score })}</p>
+        <button class="chef-primary" type="button" data-action="start">${tr("Play Again")}</button>
+        <button class="chef-secondary" type="button" data-action="close">${tr("Back to Menu")}</button>
       </div>`;
     focusTitle();
   }

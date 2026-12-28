@@ -14,7 +14,8 @@
   function listContext() {
     const query = root.querySelector("#menu-search")?.value.trim();
     if (query) return "Menu search results";
-    const tab = root.querySelector('.category-tabs button[aria-pressed="true"]')?.textContent.trim();
+    const label = root.querySelector('.category-tabs button[aria-pressed="true"]')?.textContent.trim();
+    const tab = label;
     return tab && tab !== "All" ? "Menu category: " + tab : "Menu all";
   }
 
@@ -107,7 +108,8 @@
       const matches = menu.filter(item => item.name.toLowerCase().includes(query));
       if (!matches.length) return;
       // Only send text taken from the menu catalog, never arbitrary input.
-      const term = matches.length === 1 ? matches[0].name : query;
+      const term = matches.length === 1 ? matches[0].name : matches.some(item => item.name.toLowerCase().includes(query)) ? query : null;
+      if (!term) return;
       if (term === lastSearch) return;
       track("search", { search_term: term });
       lastSearch = term;
