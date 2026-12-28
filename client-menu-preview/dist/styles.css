@@ -3,3 +3,5 @@
 .menu-search input::-webkit-search-cancel-button{-webkit-appearance:none}.search-clear{position:absolute;right:3px;top:50%;transform:translateY(-50%);width:44px;height:44px;border:0;border-radius:8px;background:transparent;color:#333;font-size:28px;line-height:1;display:grid;place-items:center}.search-clear:hover{background:#f5c033}.search-clear:focus-visible{outline-offset:-3px}
 
 .call-us-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:24px;background:#f5c033;color:#111;font-size:15px;font-weight:700;text-decoration:none;white-space:nowrap}.call-us-button:hover{background:#ffd363}.call-us-button:focus-visible{outline:3px solid #f5c033;outline-offset:3px}.seo-header .menu-brand-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+
+.call-us-button{gap:8px}.call-us-icon{width:19px;height:19px;flex:none}
